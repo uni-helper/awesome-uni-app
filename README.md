@@ -111,6 +111,7 @@
 - [z-paging](https://github.com/SmileZXLee/uni-z-paging) ![stars](https://img.shields.io/github/stars/SmileZXLee/uni-z-paging) - 一个 uni-app 的分页组件，全平台兼容，支持自定义下拉刷新、上拉加载更多，支持虚拟列表，支持自动管理空数据图、点击返回顶部，支持聊天分页、本地分页，支持展示最后更新时间，支持国际化等等
 - ![vue3] [uni-echarts](https://github.com/xiaohe0601/uni-echarts) ![stars](https://img.shields.io/github/stars/xiaohe0601/uni-echarts) - 适用于 uni-app 的 Apache ECharts 组件。
 - ![vue3] [hy-app](https://github.com/MrGao-hy/hy-design-uni) ![stars](https://img.shields.io/github/stars/MrGao-hy/hy-design-uni) - 📱一款使用 Vue3 + Ts 构建、面向 uni‑app 的跨端组件库。现已封装八十余款高质量业务组件，完整兼容小程序、H5、App‑plus 等多端环境；支持灵活的主题定制、样式变量覆盖，内置完善的国际化方案
+- ![vue3] [mugsun-uniappx-ui](https://github.com/mugsun/mugsun-uniappx-ui) ![stars](https://img.shields.io/github/stars/mugsun/mugsun-uniappx-ui) - 面向 uni-app x 蒸汽模式（Vapor + 标准 TS）的五端开源 UI 组件库，支持 Android/iOS/鸿蒙/微信小程序/Web，MIT 协议。
 
 ## 打包器插件
 
